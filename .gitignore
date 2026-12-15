@@ -1,0 +1,43 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Archivos locales del SDK (rutas de tu PC)
+local.properties
+
+# IP del celular para depuracion por WiFi (dato personal de tu red)
+wifi_device.txt
+
+# APK y paquetes generados
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Claves de firma (nunca subir)
+*.jks
+*.keystore
+
+# Logs y temporales
+*.log
+log*.txt
+*.tmp
+
+# Archivos de apoyo locales
+estructura.txt
+tamanos.txt
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.cxx/
+captures/
+
+# VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
