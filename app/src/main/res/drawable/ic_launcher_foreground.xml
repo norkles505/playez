@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- El dibujo original mide 600x600; se escala para quedar dentro de la zona segura -->
+    <group
+        android:pivotX="0"
+        android:pivotY="0"
+        android:scaleX="0.0976"
+        android:scaleY="0.0976"
+        android:translateX="23.94"
+        android:translateY="24.96">
+
+        <path
+            android:pathData="M134.529,30.89 L134.529,564.108"
+            android:strokeColor="#22E05A"
+            android:strokeWidth="80" />
+        <path
+            android:pathData="M205.877,75.76 L205.877,518.195"
+            android:strokeColor="#22E05A"
+            android:strokeWidth="80" />
+        <path
+            android:pathData="M279.225,123.76 L279.225,472.282"
+            android:strokeColor="#22E05A"
+            android:strokeWidth="80" />
+        <path
+            android:pathData="M350.573,169.673 L350.573,426.369"
+            android:strokeColor="#22E05A"
+            android:strokeWidth="80" />
+        <path
+            android:pathData="M417.312,213.499 L417.312,383.586"
+            android:strokeColor="#22E05A"
+            android:strokeWidth="80" />
+        <path
+            android:pathData="M481.66,258.369 L481.66,338.716"
+            android:strokeColor="#22E05A"
+            android:strokeWidth="80" />
+    </group>
+</vector>
