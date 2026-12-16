@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <title>playez-verde</title>
+  <rect width="600" height="600" fill="#0B0B0D"/>
+  <g fill="none" stroke="#22E05A" stroke-width="80" stroke-miterlimit="10" transform="translate(300 300) scale(0.85) translate(-308 -297.5)">
+    <line x1="134.529" y1="30.89" x2="134.529" y2="564.108"/>
+    <line x1="205.877" y1="75.76" x2="205.877" y2="518.195"/>
+    <line x1="279.225" y1="123.76" x2="279.225" y2="472.282"/>
+    <line x1="350.573" y1="169.673" x2="350.573" y2="426.369"/>
+    <line x1="417.312" y1="213.499" x2="417.312" y2="383.586"/>
+    <line x1="481.66" y1="258.369" x2="481.66" y2="338.716"/>
+  </g>
+</svg>

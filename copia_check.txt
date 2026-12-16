@@ -1,0 +1,20 @@
+app\src\main\AndroidManifest.xml
+app\src\main\java\com\playez\app\MainActivity.kt
+app\src\main\java\com\playez\app\ReproduccionService.kt
+app\src\main\java\com\playez\app\Reproductor.kt
+app\src\main\java\com\playez\app\Wrapped.kt
+app\src\main\res\drawable\ic_close.xml
+app\src\main\res\drawable\ic_launcher_foreground.xml
+app\src\main\res\drawable\ic_play.xml
+app\src\main\res\drawable\ic_sec_corazon.xml
+app\src\main\res\drawable\ic_sec_lista.xml
+app\src\main\res\drawable\ic_sec_wrapped.xml
+app\src\main\res\drawable\ic_tab_history.xml
+app\src\main\res\drawable\ic_tab_home.xml
+app\src\main\res\drawable\ic_tab_person.xml
+app\src\main\res\drawable\ic_tab_search.xml
+app\src\main\res\mipmap-anydpi-v24\ic_launcher.xml
+app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml
+app\src\main\res\values\ic_launcher_background.xml
+18 archivo(s) copiado(s)
+COPIA_OK 
